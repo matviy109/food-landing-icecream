@@ -1,0 +1,435 @@
+    
+    
+    *, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html, body {
+    overflow-x: hidden;
+}
+
+body {
+    background-color: rgb(0, 0, 0);
+    color: white;
+    font-family: "Alexandria", sans-serif;
+    font-weight: 300;
+    margin: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.container {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 clamp(16px, 4vw, 32px);
+}
+
+.accent {
+    color: rgb(185, 39, 80);
+}
+
+/* Header */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    padding-top: 32px;
+    padding-bottom: 32px;
+}
+
+.navigation {
+    display: flex;
+    flex-wrap: wrap;
+    gap: clamp(20px, 5vw, 92px);
+    font-size: 18px;
+}
+
+.socials {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+/* Hero */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.hero-text {
+    flex: 1 1 420px;
+    max-width: 520px;
+}
+
+.hero-title {
+    font-size: clamp(34px, 5vw, 58px);
+    font-weight: 400;
+    line-height: 1.12;
+    margin: 12px 0 20px;
+}
+
+.hero-desc {
+    color: rgb(129, 129, 129);
+    font-weight: 400;
+    font-size: clamp(15px, 1.4vw, 18px);
+    line-height: 1.6;
+    margin-bottom: 28px;
+}
+
+.hero-media {
+    flex: 1 1 420px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.hero-button {
+    background-color: rgba(210, 49, 102, 1);
+    color: white;
+    border-radius: 5px;
+    min-width: 165px;
+    height: 49px;
+    padding: 13px 28px;
+    outline: none;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/* About */
+.about {
+    position: relative;
+    text-align: center;
+    margin-top: 80px;
+    margin-bottom: 80px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.about-title {
+    position: relative;
+    z-index: 2;
+    color: rgb(41, 41, 41);
+    font-size: clamp(24px, 4vw, 53px);
+    font-weight: 400;
+    line-height: 1.25;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.about-span {
+    color: white;
+}
+
+.about-decor {
+    position: absolute;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.about-milk {
+    width: clamp(72px, 11vw, 144px);
+    left: 2%;
+    bottom: -24px;
+}
+
+.about-strawberry {
+    width: clamp(54px, 7vw, 90px);
+    right: 42%;
+    bottom: -48px;
+}
+
+.about-pistachio {
+    width: clamp(72px, 10vw, 137px);
+    right: 4%;
+    top: -28px;
+}
+
+/* Products */
+.products {
+    font-family: "Roboto", sans-serif;
+    margin-top: 80px;
+}
+
+.products-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.products-controls {
+    display: flex;
+    gap: 8px;
+}
+
+.products-button {
+    width: 48px;
+    height: 48px;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    display: grid;
+    place-items: center;
+}
+
+.products-list {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 12px;
+}
+
+.product {
+    flex: 0 0 300px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+    scroll-snap-align: start;
+}
+
+.product-body {
+    background-color: rgb(21, 21, 21);
+    border-radius: 20px;
+    padding: 24px;
+    z-index: 2;
+    margin-top: -24px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.product-body h3 {
+    margin: 0 0 10px;
+    font-size: 26px;
+}
+
+.product-body p {
+    color: rgb(133, 133, 133);
+    margin: 0 0 20px;
+    line-height: 1.5;
+}
+
+.product-price {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.product-price h4 {
+    margin: 0;
+    font-size: 26px;
+}
+
+.product-price span {
+    font-size: 18px;
+    color: rgb(133, 133, 133);
+    text-decoration: line-through;
+}
+
+.product-btn {
+    width: 100%;
+}
+
+/* Contact */
+.contact {
+    margin-top: 100px;
+    background-image: url(/img/img-form-Background.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 520px;
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 28px;
+    border-radius: 24px;
+}
+
+.contact-title {
+    color: white;
+    font-size: clamp(28px, 4.6vw, 57px);
+    font-weight: 400;
+    line-height: 1.2;
+    margin: 0;
+}
+
+.contact form {
+    display: flex;
+    align-items: center;
+    border: 1px solid #fff;
+    border-radius: 100px;
+    width: 100%;
+    max-width: 500px;
+    padding: 4px;
+    background-color: rgba(0, 0, 0, 0.35);
+}
+
+.contact form input {
+    flex: 1 1 auto;
+    min-width: 0;
+    border: none;
+    background: transparent;
+    color: #fff;
+    padding: 16px 20px;
+    font-size: 16px;
+    outline: none;
+}
+
+.contact form button {
+    background-color: rgb(185, 39, 80);
+    color: #fff;
+    border: none;
+    border-radius: 100px;
+    padding: 14px 24px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+/* Footer */
+.site-footer {
+    display: grid;
+    grid-template-columns: minmax(220px, 1.4fr) repeat(4, minmax(120px, 1fr));
+    gap: 32px;
+    margin-top: 90px;
+    margin-bottom: 80px;
+    align-items: start;
+}
+
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.footer-desc {
+    font-size: 14px;
+    color: rgb(107, 107, 107);
+    margin: 0;
+    line-height: 1.6;
+}
+
+.footer-heading {
+    color: #fff;
+    font-weight: 400;
+    margin: 0 0 18px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    color: rgb(203, 203, 203);
+}
+
+/* Tablets & smaller */
+@media (max-width: 992px) {
+    .site-header {
+        flex-wrap: wrap;
+    }
+
+    .navigation {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 28px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero-text {
+        max-width: 100%;
+    }
+
+    .hero-media {
+        justify-content: center;
+    }
+
+    .site-footer {
+        grid-template-columns: repeat(2, minmax(160px, 1fr));
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+}
+
+/* Mobile: логотип Violy у верхньому лівому куті футера */
+@media (max-width: 576px) {
+    .site-header {
+        gap: 14px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+
+    .navigation {
+        justify-content: flex-start;
+        gap: 16px;
+        font-size: 15px;
+    }
+
+    .about-decor {
+        display: none;
+    }
+
+    .contact {
+        min-height: 380px;
+        margin-top: 72px;
+    }
+
+    .contact form {
+        flex-direction: column;
+        border-radius: 24px;
+        gap: 8px;
+        padding: 10px;
+    }
+
+    .contact form button {
+        width: 100%;
+    }
+
+    .site-footer {
+        position: relative;
+        grid-template-columns: 1fr 1fr;
+        padding-top: 56px; /* місце для логотипа у самому лівому верхньому куті */
+        margin-top: 64px;
+        margin-bottom: 48px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-logo {
+        position: absolute;
+        top: 0;
+        left: 0;
+    }
+}

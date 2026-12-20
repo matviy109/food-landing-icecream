@@ -7,14 +7,20 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
     <style>
 
 
-  body{
+        body{
             background-color: rgb(0, 0, 0);
             color: white;
             font-family: "Alexandria", sans-serif;
             font-weight: 300;
+            margin: 0px 96px;
+
         }
         header{
             display: flex;
@@ -36,8 +42,8 @@
         }
         .hero{
             display: flex;
-            margin: 0px 96px;
             justify-content: space-between;
+            margin-top: 60px;
 
         }
         .hero-text{
@@ -54,12 +60,96 @@
             border: none;
             cursor: pointer;
         }
+        .about-span{
+            color: white;
+        }
+        .about{
+            display: flex;
+            text-align: center;
+            margin: 60px 164px;
+            font-weight: 400;
+        }
+        .products-button{
+            width: 48px;
+            height: 48px;
+            background-color: rgb(25, 25, 25, 0);
+            border: none;
+            cursor: pointer;
+        }
+        .products-list{
+            display: flex;
+            gap: 20px;
+            overflow-x: auto;
+        }
+        .product{
+            display: flex;
+            flex-direction: column;
+            width: 300px;
+            border-radius: 20px;
+            
+        }
+        .products{
+            font-family: "Roboto", sans-serif;
+        }
+        .contact{
+            margin-top: 120px;
+            background-image: url(/img/img-form-Background.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            width: 100%;
+            min-height: 600px;
+            padding: 60px 20px;
+            box-sizing: border-box;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            gap: 20px;
+            font-family: "Alexandria", sans-serif;
+        }
+        .contact form{
+            display: flex;
+            background-color: transparent;
+            border: 1px solid #fff;
+            border-radius: 100px;
+            
+            width: 100%;
+            max-width: 500px;
+            box-sizing: border-box;
+
+        }
+        .contact form input{
+            flex-grow: 1;
+            border: 1px solid #fff;
+             border-radius: 100px;
+             border: none;
+             background: transparent;
+             padding: 20px 24px;
+             font-size: 16px;
+             outline: none;
+        }
+        .contact form button{
+            background-color:rgb(185, 39, 80) ;
+            color: #fff;
+            border: none;
+            border-radius: 100px;
+            padding: 0 25px;
+            font-size: 16px;
+            font-weight: 500;
+            cursor: pointer;
+            
+        }
+        footer{
+          margin-bottom:100px ;
+          display: flex;
+        }
     </style>
 
 </head>
 <body>
     <header>
-       <a href="#"><img width="128px" src="/img/Logo.png" alt="logo"></a> 
+       <a href="#"><img width="128px" src="../img/Logo.png" alt="logo"></a> 
        <nav class="navigation">
             <a href="#">Main</a>
             <a href="#">About Us</a>
@@ -67,10 +157,10 @@
             <a href="#">App</a>
        </nav>
        <nav >
-            <a href="#"><img width="36px" src="/img/Inst.png" alt="logo"></a> 
-            <a href="#"><img width="36px" src="/img/Facebook.png" alt="logo"></a> 
-            <a href="#"><img width="36px" src="/img/TikTok.png" alt="logo"></a> 
-            <a href="#"><img width="36px" src="/img/YouTube.png" alt="logo"></a> 
+            <a href="#"><img width="36px" src="../img/Inst.png" alt="logo"></a> 
+            <a href="#"><img width="36px" src="../img/Facebook.png" alt="logo"></a> 
+            <a href="#"><img width="36px" src="../img/TikTok.png" alt="logo"></a> 
+            <a href="#"><img width="36px" src="../img/YouTube.png" alt="logo"></a> 
         </nav>
     </header>
     <main>
@@ -80,27 +170,214 @@
                 <h1 style="font-size: 58px; font-weight: 400;">Feel inside cold with our delicious 
                     <span style="color: rgb(185, 39, 80);">ice-cream</span>
                 </h1>
-                <p>
+                <p style="color: rgb(129, 129, 129); font-weight: 400; font-size: 18px;">
                     Some food has looked so awful that it's looked 
                     like something that the dog's brought home, 
                     yet after one mouthful I've been left eating 
                     my thoughts, my words.
                 </p>
-                <button>Buy Now</button>
+                <button  type="button" class="hero-button">Buy Now</button>
             </div>
             <img width="588px" src="/img/img-main.png">
-        </section>
+            </section>
         <section class="about">
-            <h1>
-                <span>Porem ipsum dolor sit amet, consectetur adipiscing elit.</span>
+            <h1 style="color: rgb(41, 41, 41); font-size: 53px; ">
+                <span class="about-span">Porem ipsum dolor sit amet, consectetur adipiscing elit.</span>
                 Nunc vulputate libero et velit interdum, ac aliquet odio mattis. 
-                Class aptent taciti sociosqu ad litora torquent<span>per conubia nostra, 
+                Class aptent taciti sociosqu ad litora torquent<span class="about-span">per conubia nostra, 
                     per inceptos himenaeos.</span>
             </h1>
-            <img src="/img/img-milk.png">
-            <img src="/img/img-pistachio.png">
-            <img src="/img/img-strawberry (1).png">
+            <img style="position: absolute; width: 144px; top: 948px;" src="/img/img-milk.png">
+            <img style="position: absolute; width: 90px; top: 1130px; right: 45%; "  src="/img/img-strawberry (1).png">
+            <img style="position: absolute; width: 137px; top: 770px; right: 400px;"  src="/img/img-pistachio.png">
         </section>  
+
+        <section class="products">
+            <div style="display: flex; align-items: center; justify-content: space-between;">
+                <h1>Our Product</h1>
+                <div>
+                    <button class="products-button"><img class="products-button"  src="/img/left.png"></button>
+                    <button class="products-button"><img class="products-button"  src="/img/right.png"></button>
+                </div>
+            </div>
+            <div class="products-list">
+                <div class="product">
+                    <img src="/img/product1.png">
+                    <div style="background-color:rgb(21, 21, 21); border-radius: 20px; padding: 24px; z-index: 10; margin-top: -30px;">
+                        <h3 style="margin: 0; font-size: 26px;">
+                            Brown bread
+                        </h3>
+                        <p style="color: rgb(133, 133, 133);">
+                            Bon Au Pain is a pioneer in the healthy fast food scene.Bon 
+                        </p>
+                        <div style="display: flex; flex-direction: column;">
+                            <div style="display: flex; align-items: center; margin-top: -36px;" >
+                                <h4 style="font-size: 26px;">
+                                    $19.55
+                                </h4>
+                                <span style="font-size: 18px; color: rgb(133, 133, 133); margin-left: 10px; 
+                                 text-decoration: line-through;">$22.55</span>
+                            </div>
+                 
+                            <button style="width: 100%;; margin-top: -20px;" type="button" class="hero-button">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="/img/product2.png">
+                    <div style="background-color:rgb(21, 21, 21); border-radius: 20px; padding: 24px; z-index: 10; margin-top: -30px;">
+                        <h3 style="margin: 0; font-size: 26px;">
+                            Brown bread
+                        </h3>
+                        <p style="color: rgb(133, 133, 133);">
+                            Bon Au Pain is a pioneer in the healthy fast food scene.Bon 
+                        </p>
+                        <div style="display: flex; flex-direction: column;">
+                            <div style="display: flex; align-items: center; margin-top: -36px;" >
+                                <h4 style="font-size: 26px;">
+                                    $19.55
+                                </h4>
+                                <span style="font-size: 18px; color: rgb(133, 133, 133); margin-left: 10px; 
+                                 text-decoration: line-through;">$22.55</span>
+                            </div>
+                 
+                            <button style="width: 100%;; margin-top: -20px;" type="button" class="hero-button">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="/img/product3.png">
+                    <div
+                    style="background-color:rgb(21, 21, 21); border-radius: 20px; padding: 24px; z-index: 10; margin-top: -30px;">
+                        <h3 style="margin: 0; font-size: 26px;">
+                            Brown bread
+                        </h3>
+                        <p style="color: rgb(133, 133, 133);">
+                            Bon Au Pain is a pioneer in the healthy fast food scene.Bon 
+                        </p>
+                        <div style="display: flex; flex-direction: column;">
+                            <div style="display: flex; align-items: center; margin-top: -36px;" >
+                                <h4 style="font-size: 26px;">
+                                    $19.55
+                                </h4>
+                                <span style="font-size: 18px; color: rgb(133, 133, 133); margin-left: 10px; 
+                                 text-decoration: line-through;">$22.55</span>
+                            </div>
+                 
+                            <button style="width: 100%;; margin-top: -20px;" type="button" class="hero-button">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="/img/product4.png">
+                    <div style="background-color:rgb(21, 21, 21); border-radius: 20px; padding: 24px; z-index: 10; margin-top: -30px;">
+                        <h3 style="margin: 0; font-size: 26px;">
+                            Brown bread
+                        </h3>
+                        <p style="color: rgb(133, 133, 133);">
+                            Bon Au Pain is a pioneer in the healthy fast food scene.Bon 
+                        </p>
+                        <div style="display: flex; flex-direction: column;">
+                            <div style="display: flex; align-items: center; margin-top: -36px;" >
+                                <h4 style="font-size: 26px;">
+                                    $19.55
+                                </h4>
+                                <span style="font-size: 18px; color: rgb(133, 133, 133); margin-left: 10px; 
+                                 text-decoration: line-through;">$22.55</span>
+                            </div>
+                 
+                            <button style="width: 100%;; margin-top: -20px;" type="button" class="hero-button">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="/img/product1.png">
+                    <div style="background-color:rgb(21, 21, 21); border-radius: 20px; padding: 24px; z-index: 10; margin-top: -30px;">
+                        <h3 style="margin: 0; font-size: 26px;">
+                            Brown bread
+                        </h3>
+                        <p style="color: rgb(133, 133, 133);">
+                            Bon Au Pain is a pioneer in the healthy fast food scene.Bon 
+                        </p>
+                        <div style="display: flex; flex-direction: column;">
+                            <div style="display: flex; align-items: center; margin-top: -36px;" >
+                                <h4 style="font-size: 26px;">
+                                    $19.55
+                                </h4>
+                                <span style="font-size: 18px; color: rgb(133, 133, 133); margin-left: 10px; 
+                                 text-decoration: line-through;">$22.55</span>
+                            </div>
+                 
+                            <button style="width: 100%;; margin-top: -20px;" type="button" class="hero-button">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="contact" style="display: flex;">
+           
+            <span style="color: white; font-size: 57px; font-weight: 400;"><span style="color: rgb(185, 39, 80);">Have Question </span> in Mind? <br> Let us help you</span>
+            <form action="">
+                <input placeholder="Enter your question" type="">
+                <button >send</button>
+            </form>
+        </section>
+        <footer style="justify-content: space-between ; margin-top: 100px;">
+            <div style="width: 220px; ">
+             <a href="#"><img width="128px" src="../img/Logo.png" alt="logo"></a> 
+                <p style="font-size: 14px; color: rgb(107, 107, 107);">Some food has looked so awful that it's looked like something that the dog's brought home.</p>
+              <nav >
+            <a href="#"><img width="36px" src="../img/Inst.png" alt="logo"></a> 
+            <a href="#"><img width="36px" src="../img/Facebook.png" alt="logo"></a> 
+            <a href="#"><img width="36px" src="../img/TikTok.png" alt="logo"></a> 
+            <a href="#"><img width="36px" src="../img/YouTube.png" alt="logo"></a> 
+        </nav>
+             </div>
+             <div style="color: rgb(203, 203, 203 );">
+                <p style="color: #fff; font-weight: 400;">
+                    MENU
+                </p>
+                <div style="margin-top: 30px;">
+                <p>Main</p>
+                <p>About Us</p>
+                <p>Trainers</p>
+                <p>Pricing</p>
+                </div>    
+             </div>
+              <div style="color: rgb(203, 203, 203 );">
+                <p style="color: #fff; font-weight: 400;">
+                    MENU
+                </p>
+                <div style="margin-top: 30px;">
+                <p>Main</p>
+                <p>About Us</p>
+                <p>Trainers</p>
+                <p>Pricing</p>
+                </div>    
+             </div>
+              <div style="color: rgb(203, 203, 203 );">
+                <p style="color: #fff; font-weight: 400;">
+                    MENU
+                </p>
+                <div style="margin-top: 30px;">
+                <p>Main</p>
+                <p>About Us</p>
+                <p>Trainers</p>
+                <p>Pricing</p>
+                </div>    
+             </div>
+              <div style="color: rgb(203, 203, 203 );">
+                <p style="color: #fff; font-weight: 400;">
+                    MENU
+                </p>
+                <div style="margin-top: 30px;">
+                <p>Main</p>
+                <p>About Us</p>
+                <p>Trainers</p>
+                <p>Pricing</p>
+                </div>    
+             </div>
+        </footer>
     </main>
 </body>
 </html>
